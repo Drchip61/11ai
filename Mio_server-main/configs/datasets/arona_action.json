@@ -1,0 +1,174 @@
+{
+    "data": [
+        {
+            "comment": "Nodding enthusiastically",
+            "keys": [
+                "熱心にうなずく",
+                "Nodding enthusiastically",
+                "showing eager agreement",
+                "expressing energetic approval",
+                "responding with enthusiasm",
+                "happily acknowledging",
+                "indicating excited agreement"
+            ],
+            "values": ["13"]
+        },
+        {
+            "comment": "Greeting warmly",
+            "keys": [
+                "元気よく挨拶す",
+                "手を振る",
+                "Greeting warmly",
+                "offering a friendly welcome",
+                "expressing cheerful greetings",
+                "showing warm welcome",
+                "giving a heartfelt greeting",
+                "extending friendly salutations"
+            ],
+            "values": ["3"]
+        },
+        {
+            "comment": "Shrugging thoughtfully",
+            "keys": [
+                "考え込むように肩をすくめる",
+                "Shrugging thoughtfully",
+                "showing confident agreement",
+                "expressing firm approval",
+                "indicating strong assurance",
+                "demonstrating positive certainty",
+                "conveying assured confirmation"
+            ],
+            "values": ["12"]
+        },
+        {
+            "comment": "Explaining while gesturing",
+            "keys": [
+                "ジェスチャーを交えて説明す",
+                "Explaining while gesturing",
+                "showing detailed explanation",
+                "expressing clear information",
+                "demonstrating thorough details",
+                "indicating comprehensive data",
+                "conveying systematic explanation"
+            ],
+            "values": ["10"]
+        },
+        {
+            "comment": "Introducing herself formally",
+            "keys": [
+                "自己紹介する",
+                "Introducing herself formally",
+                "presenting formal introduction",
+                "offering proper self-introduction",
+                "showing formal greeting",
+                "expressing official welcome",
+                "conveying proper presentation"
+            ],
+            "values": ["6"]
+        },
+        {
+            "comment": "Making playful scary faces",
+            "keys": [
+                "ふざけて怖い顔をする",
+                "Making playful scary faces",
+                "showing playful expressions",
+                "expressing fun scariness",
+                "demonstrating silly fears",
+                "indicating playful fright",
+                "conveying amusing scares"
+            ],
+            "values": ["9"]
+        },
+        {
+            "comment": "Poking fingers together",
+            "keys": [
+                "指を突き合わせる",
+                "Poking fingers together",
+                "showing shy gesture",
+                "expressing nervous movement",
+                "indicating timid action",
+                "demonstrating bashful motion",
+                "conveying hesitant gesture"
+            ],
+            "values": ["7"]
+        },
+        {
+            "comment": "Presenting information",
+            "keys": [
+                "情報を提示する",
+                "Presenting information",
+                "demonstrating with hand movements",
+                "showing through gestures",
+                "expressing through movement",
+                "indicating with physical guidance",
+                "conveying through motion"
+            ],
+            "values": ["5"]
+        },
+        {
+            "comment": "Looking shocked and dismayed",
+            "keys": [
+                "驚きと困惑の表情を見せる",
+                "Looking shocked and dismayed",
+                "showing sudden surprise",
+                "expressing deep concern",
+                "indicating strong shock",
+                "demonstrating visible distress",
+                "conveying unexpected dismay"
+            ],
+            "values": ["8"]
+        },
+        {
+            "comment": "Giving a gentle reminder",
+            "keys": [
+                "優しく注意する",
+                "Giving a gentle reminder",
+                "showing careful notification",
+                "expressing kind reminder",
+                "indicating gentle notice",
+                "demonstrating soft warning",
+                "conveying friendly reminder"
+            ],
+            "values": ["1"]
+        },
+        {
+            "comment": "Deep in thought",
+            "keys": [
+                "考え込む",
+                "Deep in thought",
+                "showing concentrated thinking",
+                "expressing deep consideration",
+                "indicating serious contemplation",
+                "demonstrating focused thought",
+                "conveying careful analysis"
+            ],
+            "values": ["11"]
+        },
+        {
+            "comment": "Spinning around joyfully",
+            "keys": [
+                "嬉しそうにくるくる回る",
+                "Spinning around joyfully",
+                "showing excited movement",
+                "expressing happy rotation",
+                "indicating joyful dance",
+                "demonstrating cheerful spin",
+                "conveying delighted twirl"
+            ],
+            "values": ["2"]
+        },
+        {
+            "comment": "Offering a warm hug",
+            "keys": [
+                "優しくハグする",
+                "Offering a warm hug",
+                "showing affectionate embrace",
+                "expressing warm comfort",
+                "indicating caring gesture",
+                "demonstrating friendly embrace",
+                "conveying loving support"
+            ],
+            "values": ["4"]
+        }
+    ]
+}

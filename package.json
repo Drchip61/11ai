@@ -1,0 +1,11 @@
+{
+  "name": "mio-1v1",
+  "private": true,
+  "scripts": {
+    "dev": ".\\.venv\\Scripts\\python.exe -m uvicorn mio_server.main:app --app-dir apps/server --host 0.0.0.0 --port 3000 --env-file apps/server/.env --reload",
+    "start": ".\\.venv\\Scripts\\python.exe -m uvicorn mio_server.main:app --app-dir apps/server --host 0.0.0.0 --port 3000 --env-file apps/server/.env",
+    "test": ".\\.venv\\Scripts\\python.exe -m pytest apps/server/tests",
+    "check": ".\\.venv\\Scripts\\python.exe -m pytest apps/server/tests -q",
+    "build": ".\\.venv\\Scripts\\python.exe -m compileall apps/server/mio_server"
+  }
+}

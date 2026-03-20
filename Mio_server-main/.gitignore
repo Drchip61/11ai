@@ -1,0 +1,13 @@
+__pycache__
+tmp/
+logs/
+history/
+
+secrets.json
+run_scripts.sh
+stop_scripts.sh
+*_tmp.json
+*_tmp.yaml
+*_tmp.yml
+*.backup
+.DS_Store

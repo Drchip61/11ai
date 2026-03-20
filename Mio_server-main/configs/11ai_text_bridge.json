@@ -1,0 +1,26 @@
+{
+    "pipeline": [
+        {
+            "node_id": 0,
+            "function": "call_11ai_bridge",
+            "config": {
+                "input_vars": [
+                    {
+                        "input_name": "prompt",
+                        "sources": ["text", "prompt"]
+                    }
+                ],
+                "pass_vars": [],
+                "next_nodes": [],
+                "server_url": "http://127.0.0.1:3000",
+                "request_timeout_s": 5,
+                "reply_timeout_s": 60,
+                "poll_interval_s": 0.1,
+                "channel": "mio-server-main-text",
+                "locale": "zh-CN",
+                "timezone": "Asia/Shanghai",
+                "emit_signals": false
+            }
+        }
+    ]
+}

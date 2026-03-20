@@ -1,0 +1,170 @@
+{
+    "data": [
+        {
+            "comment": "Idle state: Expressing readiness and availability",
+            "keys": ["站立不动", "微笑", "点头"],
+            "values": ["2", "3", "4"]
+        },
+        {
+            "comment": "Formal greeting: Expressing gratitude and welcome",
+            "keys": ["鞠躬", "问好"],
+            "values": ["6"]
+        },
+        {
+            "comment": "Energetic greeting: Expressing enthusiasm and positivity",
+            "keys": ["跳跃"],
+            "values": ["7"]
+        },
+        {
+            "comment": "Tired greeting: Expressing fatigue or sleepiness",
+            "keys": ["疲惫擦眼睛", "疲倦"],
+            "values": ["8"]
+        },
+        {
+            "comment": "Guiding attention to the right: Using both hands to direct focus",
+            "keys": ["双手手掌向右引导"],
+            "values": ["27"]
+        },
+        {
+            "comment": "Guiding attention to the left: Using both hands to direct focus",
+            "keys": ["双手手掌向左引导"],
+            "values": ["30"]
+        },
+        {
+            "comment": "Guiding attention to the front: Using both hands to direct focus",
+            "keys": ["双手手掌向前引导"],
+            "values": ["33"]
+        },
+        {
+            "comment": "Pointing upwards with right hand: Directing attention with facial orientation",
+            "keys": ["右手指向上引导并面向"],
+            "values": ["37"]
+        },
+        {
+            "comment": "Pointing to the right with right hand: Directing attention with facial orientation",
+            "keys": ["右手指向右引导并面向"],
+            "values": ["39"]
+        },
+        {
+            "comment": "Pointing to the left with right hand: Directing attention with facial orientation",
+            "keys": ["右手指向左引导并面向"],
+            "values": ["40"]
+        },
+        {
+            "comment": "Expressing confidence: 'Leave it to me' gesture",
+            "keys": ["交给我吧"],
+            "values": ["65"]
+        },
+        {
+            "comment": "Waving goodbye: Arm movement to say farewell",
+            "keys": ["挥手告别", "再见", "打招呼"],
+            "values": ["74", "80"]
+        },
+        {
+            "comment": "Showing appreciation: Grateful gestures",
+            "keys": ["表示感谢"],
+            "values": ["87", "88", "89"]
+        },
+        {
+            "comment": "Clapping hands to praise: Expressing admiration",
+            "keys": ["鼓掌", "鼓掌称赞", "拍手"],
+            "values": ["92"]
+        },
+        {
+            "comment": "Comforting gesture: Tapping head to reassure",
+            "keys": ["摸摸头", "拍头安慰"],
+            "values": ["93", "95"]
+        },
+        {
+            "comment": "Laughing expression: Showing amusement",
+            "keys": ["大笑"],
+            "values": ["96", "97", "98"]
+        },
+        {
+            "comment": "Showing anger: Hand on waist to express fury",
+            "keys": ["叉腰生气", "双手叉腰表示生气"],
+            "values": ["108"]
+        },
+        {
+            "comment": "Expressing confusion: Puzzled gestures",
+            "keys": ["困惑", "疑惑"],
+            "values": ["110", "111"]
+        },
+        {
+            "comment": "Countdown gesture: Showing 3, 2, 1 with fingers",
+            "keys": ["数数", "倒计时", "三二一", "倒计时，三，二，一"],
+            "values": ["112"]
+        },
+        {
+            "comment": "Showing number 1 with finger: Indicating first point",
+            "keys": ["首先。", "有一个重点。", "重要的是。", "需要特别注意的是。", "关键在于。", "必须指出的是。", "尤为重要的是。", "值得强调的是。", "重点在于。"],
+            "values": ["113", "115"]
+        },
+        {
+            "comment": "Showing number 2 with fingers: Indicating second point",
+            "keys": ["第二。", "其次。", "有两个点。", "再者。", "另外。", "还有一点。", "接下来。", "其次要注意的是。", "另一个重要的点是。", "第二个重点是。"],
+            "values": ["116"]
+        },
+        {
+            "comment": "Showing number 3 with fingers: Indicating third point",
+            "keys": [
+                "第三。",
+                "还有一个点。",
+                "总共有三个论点。",
+                "最后一个要点。",
+                "第三个方面是。",
+                "再一个重要的点是。",
+                "另外一个关键点。",
+                "第三个论点是。",
+                "还有一点需要提及。",
+                "最后但同样重要的是。"
+            ],
+            "values": ["117"]
+        },
+        {
+            "comment": "Picking up phone: Starting order delivery",
+            "keys": ["接电话", "拿起电话", "开始询问。"],
+            "values": ["118"]
+        },
+        {
+            "comment": "Hanging up phone: Ending order delivery",
+            "keys": ["挂电话", "挂断电话", "结束询问。"],
+            "values": ["131"]
+        },
+        {
+            "comment": "Talking on phone: Ordering delivery",
+            "keys": ["打电话", "拿着电话交谈", "正在询问。"],
+            "values": ["132"]
+        },
+        {
+            "comment": "Waving hand palm to negate: Expressing disagreement",
+            "keys": ["拒绝的手势", "摆手否定"],
+            "values": ["133"]
+        },
+        {
+            "comment": "Crossing arms to refuse: Expressing strong disagreement",
+            "keys": ["双臂交叉拒绝"],
+            "values": ["150"]
+        },
+        {
+            "comment": "Shaking head to negate: Expressing disagreement with head movement",
+            "keys": ["摇头否定"],
+            "values": ["153"]
+        },
+        {
+            "comment": "Holding umbrella: Indicating rainy weather",
+            "keys": ["打伞的动作", "撑伞，雨天"],
+            "values": ["156"]
+        },
+        {
+            "comment": "Hand against sun: Indicating hot weather",
+            "keys": ["好热啊。", "手遮太阳，炎热"],
+            "values": ["157"]
+        },
+        {
+            "comment": "Coughing: Indicating cold weather or illness",
+            "keys": ["咳嗽，感冒"],
+            "values": ["160"]
+        }
+    ]
+}

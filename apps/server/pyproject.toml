@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mio-server"
+version = "0.1.0"
+description = "Mio 1v1 companion backend built with FastAPI"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn>=0.34,<1.0",
+  "pydantic>=2.10,<3.0",
+  "langchain>=0.3,<0.4",
+  "langchain-openai>=0.3,<0.4",
+  "langchain-anthropic>=0.3,<0.4",
+  "langchain-huggingface>=0.1,<0.2",
+  "langchain-chroma>=0.2,<0.3",
+  "chromadb>=0.5,<1.0",
+  "sentence-transformers>=3.3,<4.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9.0",
+  "httpx>=0.28,<1.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mio_server*"]
+
+[tool.setuptools.package-data]
+mio_server = ["assets/**/*.txt", "assets/**/*.json", "assets/**/*.jsonl"]

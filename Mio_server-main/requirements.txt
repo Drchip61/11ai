@@ -1,0 +1,10 @@
+websockets
+fastapi
+uvicorn
+requests
+python-multipart
+
+numpy
+pydub
+
+openai

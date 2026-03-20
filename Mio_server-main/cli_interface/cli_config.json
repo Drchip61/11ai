@@ -1,0 +1,7 @@
+{
+    "client_id": "test-web-client",
+    "pipeline": "test_text_tmp",
+    "url": "http://127.0.0.1:8000",
+    "mode": "text",
+    "output": ["text"]
+}
